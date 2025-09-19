@@ -1,0 +1,113 @@
+.three-card-game {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #e0e7ff 0%, #f8fafc 100%);
+  min-height: 100vh;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.three-card-game h1 {
+  font-size: 2.5rem;
+  color: #2d3748;
+  margin-bottom: 32px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.players-container {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.player-panel {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+  width: 320px;
+  min-height: 260px;
+  transition: box-shadow 0.2s;
+}
+
+.player-panel:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+}
+
+.player-panel h2 {
+  font-size: 1.4rem;
+  color: #2563eb;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.score {
+  font-size: 1.1rem;
+  color: #475569;
+  margin-bottom: 18px;
+}
+
+.cards-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.card-img {
+  width: 100px;
+  height: 150px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  background: #f1f5f9;
+  border: 2px solid #cbd5e1;
+  transition: transform 0.2s, border-color 0.2s;
+
+  /* Dealing animation */
+  opacity: 0;
+  transform: translateY(-20px) scale(0.95);
+  animation: deal 0.4s forwards;
+}
+
+.card-img:hover {
+  transform: scale(1.07) rotate(-2deg);
+  border-color: #2563eb;
+}
+
+@keyframes deal {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.draw-btn {
+  margin-top: 18px;
+  padding: 14px 36px;
+  font-size: 1.2rem;
+  background: linear-gradient(90deg, #2563eb 0%, #60a5fa 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(37,99,235,0.10);
+  transition: background 0.25s, box-shadow 0.25s, transform 0.15s;
+}
+
+.draw-btn:hover {
+  background: linear-gradient(90deg, #1e40af 0%, #2563eb 100%);
+  box-shadow: 0 4px 16px rgba(37,99,235,0.18);
+  transform: translateY(-2px);
+}
+
+.result {
+  margin-top: 28px;
+  font-size: 1.15rem;
+  color: #334155;
+  min-height: 32px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
